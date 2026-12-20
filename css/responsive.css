@@ -1,0 +1,144 @@
+
+/* TABLET */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .header {
+        padding: 45px 15px 65px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .age-values {
+        gap: 35px;
+    }
+
+    .age-values span {
+        font-size: 35px;
+    }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .header {
+        padding: 38px 12px 60px;
+        border-radius: 0 0 25px 25px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    .tabs {
+        gap: 8px;
+        margin-bottom: 28px;
+    }
+
+    .tab-btn {
+        padding: 13px 15px;
+        font-size: 12px;
+        flex: 1;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .input-card {
+        padding: 22px 17px;
+    }
+
+    .hero-result {
+        padding: 28px 12px;
+    }
+
+    .hero-result h2 {
+        font-size: 20px;
+    }
+
+    .age-values {
+        gap: 22px;
+    }
+
+    .age-values span {
+        font-size: 29px;
+    }
+
+    .age-values p {
+        font-size: 12px;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 18px 8px;
+    }
+
+    .stat-card h3 {
+        font-size: 11px;
+    }
+
+    .stat-card p {
+        font-size: 20px;
+    }
+
+    .birthday-card,
+    .facts-card {
+        padding: 20px;
+    }
+
+    .result-table {
+        grid-template-columns: 1fr;
+    }
+
+    .result-table div {
+        padding: 14px;
+    }
+
+    .options {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        font-size: 14px;
+    }
+
+    .footer {
+        font-size: 11px;
+    }
+
+}
